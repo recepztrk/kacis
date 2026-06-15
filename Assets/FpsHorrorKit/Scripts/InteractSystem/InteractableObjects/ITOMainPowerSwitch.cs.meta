@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c5650db75f2c74b44ac531d032ee8a38
+AssetOrigin:
+  serializedVersion: 1
+  productId: 310075
+  packageName: FPS Horror Game Starter Pack
+  packageVersion: 1.0
+  assetPath: Assets/FpsHorrorKit/Scripts/InteractSystem/InteractableObjects/ITOMainPowerSwitch.cs
+  uploadId: 751147

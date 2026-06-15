@@ -1,0 +1,355 @@
+LIGHTING DEBUG REPORT
+Generated: 2026-06-14 14:17:59
+
+BUILD SETTINGS SCENES:
+  [0] enabled=True path=Assets/FpsHorrorKit/Scenes/MainMenu 1.unity
+  [1] enabled=True path=Assets/FpsHorrorKit/Scenes/MainScene.unity
+  [2] enabled=True path=Assets/OutdoorsScene.unity
+
+=== SCENE: Assets/FpsHorrorKit/Scenes/MainScene.unity ===
+VOLUMES (1):
+  - Settings/NIGHT_GLOBAL_VOLUME | global=True priority=999 weight=1 profile=Assets/Settings/NightGlobalVolumeProfile.asset
+      component=VisualEnvironment active=True
+        skyType=3
+        cloudType=0
+        skyAmbientMode=1
+      component=GradientSky active=True
+        multiplier=0,025
+        top=(0,004,0,006,0,011,1)
+        middle=(0,01,0,012,0,018,1)
+        bottom=(0,002,0,003,0,004,1)
+      component=Exposure active=True
+        mode=0
+        fixedExposure=-0,85
+        compensation=-0,85
+        limitMin=-0,85
+        limitMax=-0,85
+      component=Fog active=True
+        enabled=True
+        color=(0,018,0,018,0,02,1)
+        tint=(0,75,0,72,0,66,1)
+        meanFreePath=85
+        globalLightProbeDimmer=0,05
+      component=Tonemapping active=True
+        mode=2
+      component=ColorAdjustments active=True
+        postExposure=0
+        contrast=5
+        colorFilter=(0,95,0,94,0,9,1)
+        saturation=-8
+      component=IndirectLightingController active=True
+        indirectDiffuseLightingMultiplier=0,03
+        reflectionLightingMultiplier=0,04
+        reflectionProbeIntensityMultiplier=0,04
+LIGHTS (248):
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_11 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_7 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light_6 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light_1 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_16 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_D/Toilet_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_3/Point Light_23 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_19 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_12 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_1 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_A/Room_1_Lights/Area Light_3 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light | type=Point enabled=True intensity=19,89437 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_2 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_8 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light_7 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_3 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_12 | type=Point enabled=True intensity=19,89437 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_18 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_3/Point Light_25 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_14 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_16 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_21 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_6 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_2 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_23 | type=Point enabled=True intensity=19,89437 range=3,51 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_18 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Area Light_2 | type=Rectangle enabled=True intensity=83 range=0,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_1 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_26 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_6 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_17 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_F/Stairs_1_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_16 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_3 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=3,4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_1 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3,6 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_12 | type=Point enabled=True intensity=15,91549 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_19 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_12 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_19 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_4 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_1 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_7 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_E/Killer_Lights/Point Light | type=Point enabled=True intensity=19,89437 range=10 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_E/Killer_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_E/Killer_Lights/Point Light_2 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light_5 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_5 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_B_Lights/Area Light_2 | type=Rectangle enabled=True intensity=83 range=0,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_2 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_28 | type=Point enabled=True intensity=15,91549 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_23 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_5 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Area Light_3 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_1 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_18 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_9 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_16 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_7 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_1 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_3 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light_2 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_19 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_3 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_18 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_A/Room_1_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_3/Point Light_27 | type=Point enabled=True intensity=13,63793 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_E/Killer_Lights/Point Light_3 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Area Light_3 | type=Rectangle enabled=True intensity=83 range=0,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_B_Lights/Spot Light | type=Spot enabled=True intensity=321,5341 range=10 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_3 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_24 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_13 | type=Point enabled=True intensity=15,91549 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_20 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_2 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_9 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_20 | type=Point enabled=True intensity=19,89437 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_5 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_18 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_3/Point Light_26 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_3/Point Light_22 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_16 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_19 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Area Light_3 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_8 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_12 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_27 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_12 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Area Light_1 | type=Rectangle enabled=True intensity=83 range=0,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_4 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_F/Stairs_1_Lights/Point Light_16 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_E/Killer_Lights/Point Light_1 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_15 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_20 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_7 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_18 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_3 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_B_Lights/Area Light_3 | type=Rectangle enabled=True intensity=140 range=0,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_4 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_21 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_5 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_15 | type=Point enabled=True intensity=15,91549 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_5 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_1 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_6 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_17 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Spot Light | type=Spot enabled=True intensity=500 range=10 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_2/Point Light_13 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_10 | type=Point enabled=True intensity=15,91549 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_1/Point Light_11 | type=Point enabled=True intensity=19,89437 range=4,996 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_16 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_1 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_22 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_11 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_2 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_23 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Settings/Sun_DISABLED_FOR_NIGHT_MODE | type=Directional enabled=False intensity=0 range=10 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_2 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_22 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_F/Stairs_1_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_A_Lights/Point Light_3 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_B_Lights/Point Light_8 | type=Point enabled=True intensity=25 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_9 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_22 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_2 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_19 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_19 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_25 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_3 | type=Point enabled=True intensity=19,89437 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_4 | type=Point enabled=True intensity=19,89437 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_13 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_12 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_D/Room_4_Lights/Point Light_10 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_16 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_D/Toilet_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_4 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_B/Room_2_Lights/Point Light_17 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_D/Toilet_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_A/Corridor_1_Lights/Corridor_1_B_Lights/Area Light_1 | type=Rectangle enabled=True intensity=83 range=0,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Point Light_14 | type=Point enabled=True intensity=15,91549 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light_6 | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Area Light_1 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_12 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Point Light_7 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_E/Room_5_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_H/Boddrum_Room_Lİghts/Point Light | type=Point enabled=True intensity=19,89437 range=5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_2 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_14 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_C/Kitchen_Lights/Point Light_3 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_6 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_15 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_21 | type=Point enabled=True intensity=19,89437 range=3,5 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_C/Room_3_Lights/Point Light_21 | type=Point enabled=True intensity=19,89437 range=4 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_G/Bodrum_Corridor_Lights/Bodrum_Light_Part_3/Point Light_24 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_A/Room_1_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,5 color=(1,0,926,0,75,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_H/Room_8_Lights/Point Light_18 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_2_B/Corridor_2_Lights/Area Light_2 | type=Rectangle enabled=True intensity=66,31455 range=0,75 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_G/Room_7_Lights/Point Light_18 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+  - Light Switch System/Main_Light/Lights_1_F/Room_6_Lights/Point Light_8 | type=Point enabled=True intensity=19,89437 range=3 color=(1,1,1,1) cyanLike=False switch=<none>
+CYAN-LIKE LIGHTS: 0
+RENDERER MATERIAL SLOTS: 3841
+CYAN-LIKE MATERIALS (0):
+
+=== SCENE: Assets/OutdoorsScene.unity ===
+VOLUMES (2):
+  - Sky and Fog Volume | global=True priority=0 weight=0 profile=Assets/Settings/SkyandFogSettingsProfile.asset
+      component=VisualEnvironment active=True
+        skyType=4
+        cloudType=0
+        skyAmbientMode=0
+      component=PhysicallyBasedSky active=True
+        multiplier=1
+      component=Fog active=True
+        enabled=True
+        color=(0,5,0,5,0,5,1)
+        tint=(1,1,1,1)
+        meanFreePath=400
+        globalLightProbeDimmer=1
+      component=Exposure active=True
+        mode=4
+        fixedExposure=0
+        compensation=0
+        limitMin=2
+        limitMax=14
+  - NIGHT_GLOBAL_VOLUME | global=True priority=999 weight=1 profile=Assets/Settings/NightGlobalVolumeProfile.asset
+      component=VisualEnvironment active=True
+        skyType=3
+        cloudType=0
+        skyAmbientMode=1
+      component=GradientSky active=True
+        multiplier=0,025
+        top=(0,004,0,006,0,011,1)
+        middle=(0,01,0,012,0,018,1)
+        bottom=(0,002,0,003,0,004,1)
+      component=Exposure active=True
+        mode=0
+        fixedExposure=-0,85
+        compensation=-0,85
+        limitMin=-0,85
+        limitMax=-0,85
+      component=Fog active=True
+        enabled=True
+        color=(0,018,0,018,0,02,1)
+        tint=(0,75,0,72,0,66,1)
+        meanFreePath=85
+        globalLightProbeDimmer=0,05
+      component=Tonemapping active=True
+        mode=2
+      component=ColorAdjustments active=True
+        postExposure=0
+        contrast=5
+        colorFilter=(0,95,0,94,0,9,1)
+        saturation=-8
+      component=IndirectLightingController active=True
+        indirectDiffuseLightingMultiplier=0,03
+        reflectionLightingMultiplier=0,04
+        reflectionProbeIntensityMultiplier=0,04
+LIGHTS (1):
+  - Sun | type=Directional enabled=False intensity=0,01 range=10 color=(1,1,1,1) cyanLike=False switch=<none>
+CYAN-LIKE LIGHTS: 0
+RENDERER MATERIAL SLOTS: 0
+CYAN-LIKE MATERIALS (0):
